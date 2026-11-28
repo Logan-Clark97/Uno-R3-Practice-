@@ -22,4 +22,4 @@ Control an LED using a push button and an ELEGOO UNO R3. The LED turns on when t
 7. Connect H10 to the negative rail on the same side of the breadboard using a jumper wire.
 8. Connect the left and right negative rails using a jumper wire so both sides share a common ground.
 
-**Note:** The breadboard coordinates depend on the placement of the components. Keep the Arduino unplugged while wiring.
+**Note:** The breadboard coordinates depend on the placement of the components. 
