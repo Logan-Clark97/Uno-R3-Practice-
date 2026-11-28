@@ -24,6 +24,10 @@ Control an LED using a push button and an ELEGOO UNO R3. The LED turns on when t
 
 **Note:** The breadboard coordinates depend on the placement of the components. 
 
+## Source Code
+
+[View Arduino Source Code](03_Push_Button_Controlled_LED.ino)
+
 ## Project Photo
 
 ![Push Button Controlled LED](https://github.com/Logan-Clark97/Uno-R3-Practice-/blob/main/03_PushButton.jpeg?raw=true)
