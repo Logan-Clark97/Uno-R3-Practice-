@@ -23,3 +23,7 @@ Control an LED using a push button and an ELEGOO UNO R3. The LED turns on when t
 8. Connect the left and right negative rails using a jumper wire so both sides share a common ground.
 
 **Note:** The breadboard coordinates depend on the placement of the components. 
+
+## Project Photo
+
+![Push Button Controlled LED](https://github.com/Logan-Clark97/Uno-R3-Practice-/blob/main/03_PushButton.jpeg?raw=true)
