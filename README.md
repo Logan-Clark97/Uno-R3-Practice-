@@ -13,3 +13,4 @@ Here's to looking back on this repo with fond memories. To myself in the future,
 - [Project 01 - External LED Blink](01_External_LED_Blink.md)
 - [Project 02 - Traffic Light Simulator](02_Traffic_Light.md)
 - [Project 03 - Button Controlled LED](03_PushButton.md)
+- [04 - Fun Time Party](04_Fun_Time_Party.md)
