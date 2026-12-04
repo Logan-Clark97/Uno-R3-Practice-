@@ -1,0 +1,33 @@
+
+# 04 - Fun Time Party
+
+## Components Used
+- Arduino UNO R3
+- 6 × 330Ω resistors
+- 6 × LEDs
+- 12 × small jumper cables
+- Breadboard
+
+## Project Overview
+
+I was getting rather bored of the one- and two-light projects with instructions. I wanted to apply what I learned creatively for the holidays and unwind from finals with a circuit of my own making at my desk.
+
+I used the fundamentals of what I learned from my previous projects, such as controlling LEDs, using resistors, and programming digital output pins, to make this simple holiday circuit.
+
+My goal was to make all six LEDs flash in different patterns, creating a miniature holiday light show.
+
+I tried to focus on aesthetics, or at least what looks good to me, because I have zero formal training or education in this area so far. I look forward to gaining that experience in the summer of 2027 with my Intro to Robotics course.
+
+## Programming and Learning
+
+I used ChatGPT to help generate the code for this project. However, I am actively working to understand the Arduino syntax and the functionality behind each line of code.
+
+My background in C++ helps me catch on very quickly, especially when working with arrays, loops, and variables. My goal is to become increasingly independent in programming my own circuits as I continue working with the Arduino UNO R3.
+
+## Source Code
+
+[View Arduino Source Code](04_Fun_Time_Party.ino)
+
+## Project Photo
+
+![Fun Time Party Circuit](04_Fun_Time_Party.jpeg)
