@@ -42,4 +42,4 @@ now to double check the ChatGPT code while I modify it, because this is the seco
 
 ![Fun Time Party - Photo 1](04Fun_Time_Party.jpeg)
 
-![Fun Time Party - Photo 2](04FunTImeParty2.jpeg)![Fun Time Party Circuit](04_Fun_Time_Party.jpeg)
+![Fun Time Party - Photo 2](04FunTImeParty2.jpeg)
