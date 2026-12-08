@@ -19,3 +19,4 @@ Here's to looking back on this repo with fond memories. To myself in the future,
 - [03 - Push Button](03_PushButton.md)
 - [04 - Fun Time Party](04_Fun_Time_Party.md)
 - [05 - Christmas Rave](05_Christmas_Rave%20.md)
+- [06 - Multiple Button LEDs](06_Multiple_Button.md)
