@@ -6,7 +6,7 @@
 - Breadboard
 - 4 buttons
 - 4 LEDs
-- 5 resistors
+- 5 330 Ohm resistors
 - 18 jumper wires
 
 ## Project Overview
