@@ -1,12 +1,5 @@
 # 07 - Constant Fan
 
-## Project Files
-
-- [Arduino Source Code](./07_ConstantFan.ino)
-- [Project Photo](./07_ConstantFan.jpeg)
-
-![Constant Fan Project](./07_ConstantFan.jpeg)
-
 ## Materials Used
 
 - UNO R3
@@ -93,3 +86,9 @@ I now have the option in my code to make the fan run constantly or have small br
 ---
 
 **Technical note:** The breadboard positions above describe my build. Transistor pinouts can vary, so verify the exact component's datasheet before reproducing the circuit. The motor's current requirements, including startup and stall current, must be within the power supply and transistor ratings. A suitable external motor supply with a shared ground may be needed. The exact cause of the upload issue was not confirmed.
+
+## Project Files
+
+- [Arduino Source Code](./07_ConstantFan.ino)
+
+![Constant Fan Project](./07_ConstantFan.jpeg)
