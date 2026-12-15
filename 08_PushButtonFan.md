@@ -56,4 +56,9 @@ Nothing is working, code seems fine, will rewire the breadboard. Black negative 
 
 I ended up changing the code a little bit because I liked the way the fan behaved better this way. The first press will start the fan at a PWM value of 100, the second press will increase it to 155, the third press will increase it to 250, and the fourth press will turn the fan off. After the fourth press, I can start the cycle over again. I also incorporated a delay and made it to where the button has to be released before it can change the behavior of the fan again.
 
+## Source Code
+[08_PushButtonFan.ino](08_PushButtonFan.ino)
+
+## Project Photo
+![Push Button Fan](08_PushButtonFan.jpeg)
 
