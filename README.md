@@ -21,3 +21,4 @@ Here's to looking back on this repo with fond memories. To myself in the future,
 - [05 - Christmas Rave](05_Christmas_Rave%20.md)
 - [06 - Multiple Button LEDs](06_Multiple_Button.md)
 - [07 - Constant Fan](./07_ConstantFan.md)
+- [08 - Push Button Fan](08_PushButtonFan.md)
